@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Playwright" Version="1.53.0" />
+  </ItemGroup>
+
+  <Target Name="InstallPlaywrightBrowser" AfterTargets="Build"
+          Condition="'$(OS)' == 'Windows_NT' and Exists('$(TargetDir)playwright.ps1')">
+    <Message Text="Installing Playwright Chromium browser if needed..." Importance="high" />
+    <Exec Command="powershell -ExecutionPolicy Bypass -File &quot;$(TargetDir)playwright.ps1&quot; install chromium" />
+  </Target>
+
+</Project>

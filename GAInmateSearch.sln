@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GAInmateSearch.App", "GAInmateSearch.App\GAInmateSearch.App.csproj", "{A3A4BC5B-33D9-4D67-BD07-612D173B95C8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GAInmateSearch.Processing", "GAInmateSearch.Processing\GAInmateSearch.Processing.csproj", "{E517BF59-CA39-445D-8929-D28A5F0FB70D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GAInmateSearch.Automation", "GAInmateSearch.Automation\GAInmateSearch.Automation.csproj", "{DE3DD293-6CF8-4173-A599-A59AF812937F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A3A4BC5B-33D9-4D67-BD07-612D173B95C8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A3A4BC5B-33D9-4D67-BD07-612D173B95C8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A3A4BC5B-33D9-4D67-BD07-612D173B95C8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A3A4BC5B-33D9-4D67-BD07-612D173B95C8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E517BF59-CA39-445D-8929-D28A5F0FB70D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E517BF59-CA39-445D-8929-D28A5F0FB70D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E517BF59-CA39-445D-8929-D28A5F0FB70D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E517BF59-CA39-445D-8929-D28A5F0FB70D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DE3DD293-6CF8-4173-A599-A59AF812937F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DE3DD293-6CF8-4173-A599-A59AF812937F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DE3DD293-6CF8-4173-A599-A59AF812937F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DE3DD293-6CF8-4173-A599-A59AF812937F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
