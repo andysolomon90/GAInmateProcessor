@@ -3,7 +3,8 @@ ID,SaintsName,InstitutionName,Address,City,State,Zip,
 2,,Appling Pre-Rease Ctr,PO Box 247,Baxley,GA,31513,(912) 367-1761
 3,,Arrendale State Prison,PO Box 709,Alto,GA,30510,(706) 776-4700
 4,,Arrendale Trans-Ctr,PO Box 186,Alto,GA,30510,(706) 776-0845
-5,Atlanta TC,Atlanta Male Trans-Ctr,"322 Ponce De Leon Ave, NE",Atlanta,GA,30308,(404) 206-51035075
+5,Atlanta TC,Atlanta Male Trans-Ctr,332 Ponce De Leon Ave, NE,Atlanta,GA,30308,(404) 206-51035075
+5,Atlanta TC,Atlanta TC,332 Ponce De Leon Ave, NE,Atlanta,GA,30308,(404) 206-51035075
 6,Augusta SMP,Augusta State Med. Prison,3001 Gordon Hwy,Grovetown,GA,30813,(706) 855-4700
 7,Augusta TC,Augusta Trans-Ctr,601 Taylor St,Augusta,GA,30901,(706) 721-1650
 8,Autry State Prison,Autry State Prison,PO Box 648,Pelham,GA,31779,(229) 294-2940
@@ -15,11 +16,13 @@ ID,SaintsName,InstitutionName,Address,City,State,Zip,
 14,Burruss CTC,Burrus Corr Trn Cntr,PO Box 5849,Forsyth,GA,31029,(478) 994-7511
 15,,Burruss Inm Boot Camp,,,,,
 16,Calhoun State Prison,Calhoun State Prison,PO Box 249,Morgan,GA,39866,(229) 849-5000
+16,Calhoun SP,Calhoun State Prison,PO Box 249,Morgan,GA,39866,(229) 849-5000
 17,,Central State Hospital,,,,,
 18,Central SP,Central State Prison,4600 Fulton Mill Rd,Macon,GA,31208,(478) 471-2908
 19,,Clarke County CI,2825 County Farm Rd,Athens,GA,30605,(706) 613-3400
 20,,Clayton County CI,11420 S.L.R. Boulevard,Lovejoy,GA,30250,(770) 473-5777
 21,Clayton TC,Clayton Transitional CTR,PO Box 16158,Atlanta,GA,30321,(404) 675-1500
+21,Clayton TC,Clayton TC,PO Box 16158,Atlanta,GA,30321,(404) 675-1500
 22,Coastal SP,Coastal State Prison,PO Box 7150,Savannah,GA,31408,(912) 965-6330<br >
 23,,Coastal Transitional CTR,309 Stiles Ave,Savannah,GA,31405,(912) 651-0900
 24,Coffee CF,Coffee Corr Facility,1153 N Liberty St,Nicholls,GA,31554,
@@ -29,6 +32,7 @@ ID,SaintsName,InstitutionName,Address,City,State,Zip,
 28,Decatur County CI,Decatur County CI,1153 Airport Rd,Bainbridge,GA,39817,(229) 248-3035
 29,Dodge SP,Dodge State Prison,PO Box 276,Chester,GA,31012,(478) 358-7201
 30,Dooly State Prison,Dooly State Prison,PO Box 750,Unadilla,GA,31091,(478) 627-2000
+30,Dooly SP,Dooly State Prison,PO Box 750,Unadilla,GA,31091,(478) 627-2000
 31,,Effingham County CI,PO Box 235,Springfield,GA,31329,PHONE (912) 754-2108
 32,,Emanuel Det-Ctr (T.C.U.),,,,,
 33,Emanuel Women's Facility,Emanuel - Swainsboro,714 Gumlog Rd,Swainsboro,GA,30401,
@@ -40,7 +44,7 @@ ID,SaintsName,InstitutionName,Address,City,State,Zip,
 39,,Hall County CI,1694 Barber Rd,Gainesville,GA,30507,(770) 536-3672
 40,Hancock SP,Hancock State Prison,PO Box 339,Sparta,GA,31087,(706) 444-1000
 41,,Harris County CI,9982 Georgia Hwy 116,Hamilton,GA,31811,(706) 628-4959
-42,,Hays State Prison,PO Box 668,Trion,GA,30753,(706) 857-0400
+42,Hays SP,Hays State Prison,PO Box 668,Trion,GA,30753,(706) 857-0400
 43,,Helms Trans-CTR,1275 Constitution Rd,Atlanta,GA,30316,(404) 624-2413
 44,,Jackson County CI,255 Curtis Spence Dr,Jefferson,GA,30549,(706) 387-6450
 45,,Jefferson County CI,1159 Clarks Mill Rd,Louisville,GA,30434,(478) 625-7230
@@ -48,7 +52,7 @@ ID,SaintsName,InstitutionName,Address,City,State,Zip,
 95,Jenkins CC,Jenkins Corr Facility,3404 Kent Farm Dr,Millen,GA,30442,
 48,,Lagrange Trans CTR,PO Box 1309,Lagrange,GA,30241,(706) 845- 4018
 49,,Lamar Pre-Release Center,,,,,
-50,,Lee State Prison,153 Pinewood Rd,Leesburg,GA,31763,(229) 759-3110
+50,Lee SP,Lee State Prison,153 Pinewood Rd,Leesburg,GA,31763,(229) 759-3110
 51,,Long State Prison,PO Box 70,Ludowici,GA,31316,(912) 545- 3777
 52,,Macon TC,200 Henry St,Macon,GA,31206,(478) 751-6090
 53,Macon SP,Macon State Prison,PO Box 426,Oglethorpe,GA,31068,(478) 472-3400
@@ -61,7 +65,7 @@ ID,SaintsName,InstitutionName,Address,City,State,Zip,
 60,,Muscogee County CI,7175 Socerdote Ln,Columbus,GA,31908,(706) 561-3220
 61,,Paulding Det-CTR,,,,,
 62,,Pelham Pre-Release Center,,,,,
-63,,Phillips State Prison,2989 West Rock Quarry Rd,Buford,GA,30519,(770) 932-4500
+63,Phillips SP,Phillips State Prison,2989 West Rock Quarry Rd,Buford,GA,30519,(770) 932-4500
 64,,Phillips Trans-CTR,2989 West Rock Quarry Rd,Buford,GA,30519,(770) 932-4646
 65,Pulaski SP,Pulaski State Prison,PO Box 839,Hawkinsville,GA,31036,(478) 783-6000
 66,,Richmond County CI,2314 Tobacco Rd,Augusta,GA,30906,(706) 798-5572
@@ -81,13 +85,16 @@ ID,SaintsName,InstitutionName,Address,City,State,Zip,
 80,,Turner Pre-Release Center,PO Box 17,Sycamore,GA,31790,(229) 567- 4301
 81,VALDOSTA SP,Valdosta State Prison,PO Box 5368,Valdosta,GA,31603,(229) 333-7900  (229) 245-6450<br >
 82,Valdosta TC,Valdosta Trans-Ctr,363 Gil Harbin Industrial Blvd,Valdosta,GA,31601,(229) 293- 6280
+82,Valdosta TC,Valdosta TC,363 Gil Harbin Industrial Blvd,Valdosta,GA,31601,(229) 293- 6280
 83,,W Central Pre-Release Ctr,PO Box  589,Zebulon,GA,30295,(770) 567- 0531
 84,Walker SP,Walker State Prison,PO Box 98,Rock Springs,GA,30739,(706) 764-3600
-85,,Ware State Prison,3620 Harris Rd,Waycross,GA,31503,(912) 285-6400
+85,Ware SP,Ware State Prison,3620 Harris Rd,Waycross,GA,31503,(912) 285-6400
 86,,Washington State Prison,PO Box 206,Davisboro,GA,31018,(478) 348-58142361
+86,Washington SP,Washington State Prison,PO Box 206,Davisboro,GA,31018,(478) 348-58142361
 87,,Western Pre-Release Cntr,PO Box 2250,Butler,GA,31006,(478) 862- 5851
 88,Wheeler CF,Wheeler Corr Facility,PO Box 466,Alamo,GA,30411,(912) 568-1731
 89,Whitworth WF,Whitworth Facility,PO Box 769,Hartwell,GA,30643,
+89,Whitworth WF,Whitworth Women's Facility,PO Box 769,Hartwell,GA,30643,
 90,Wilcox SP,Wilcox State Prison,PO Box 397,Abbeville,GA,31001,(229) 467-3000
 91,,Wilkes Pre-Release Center,PO Box 250,Washington,GA,30673,(706) 678- 3598
 92,,Womens Det-Ctr,,,GA,,
@@ -98,16 +105,21 @@ ID,SaintsName,InstitutionName,Address,City,State,Zip,
 96,Atlanta TC,Atlanta TC,"322 Ponce De Leon Ave, NE",Atlanta,GA,30308,(404) 206-51035075
 1,Albany TC,Albany TC,304 North Washington St,Albany,GA,31701,(229) 430-3888
 7,Augusta TC,Augusta TC,601 Taylor St,Augusta,GA,30901,(706) 721-1650
-23,,Coastal TC,309 Stiles Ave,Savannah,GA,31405,(912) 651-0900
+23,Coastal TC,Coastal TC,309 Stiles Ave,Savannah,GA,31405,(912) 651-0900
 94,Riverbend C.F.,Riverbend Corr Facility,196 Laying Farm Rd,Milledgeville,GA,31061,
 97,Atlanta Male Trans Ctr,Atlanta Male Trans-Ctr,"322 Ponce De Leon Ave, NE",Atlanta,GA,30308,(404) 206-51035075
 72,Smith TC,Smith TC,PO Box 726,Glennville,GA,30427,(912) 654- 5150
 48,Charles D Hudson TC,Charles D Hudson TC,PO Box 1309,Lagrange,GA,30241,(706) 845- 4018
 89,Whitworth WF,WHITWORTH WOMEN'S FACILITY,PO Box 769,Hartwell,GA,30643,
 97,Emanuel Women's Facility,EMANUEL WOMENS FACILITY,714 Gumlog Rd,Swainsboro,GA,30401,
+97,Emanuel WF,EMANUEL WOMENS FACILITY,714 Gumlog Rd,Swainsboro,GA,30401,
 98,Carroll County CI,CARROLL COUNTY CI,96 Horsley Mill Road ,Carrollton ,GA,30117,
 99,Metro TC,METRO REENTRY FACILITY ,PO Box 17668,Atlanta,GA,30316,
 0,CHARLES D. HUDSON TC,CHARLES D. HUDSON TC,PO Box 1309,Lagrange,GA,30241,
 0,,PHILLIPS TC,2989 WEST ROCK QUARRY ROAD,BUFORD,GA,30519,
 0,,Arrendale TC,"P.O. Box 186,  2023 Gainesville, Highway, SNULL",Alto,GA,30510,
 0,McRae Women's Facility,McRae Women's Facility,112 Jim Hammock Dr,McRae-Helena,GA,31055,
+0,McRae WF,McRae Women's Facility,112 Jim Hammock Dr,McRae-Helena,GA,31055,
+0,Metro Reinvestment Center,Metro Reinvestment Center,PO Box 17668,Atlanta,GA,30316,
+0,West Central Center, West Central Center, PO Box 589, Zebulon, GA, 30295, (770) 567-0531
+0,Special Management Unit, Special Management Unit, P.O. Box 3877, Jackson, GA, 30233, (770) 567-0531

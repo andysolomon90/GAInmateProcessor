@@ -26,38 +26,58 @@ public sealed partial class InmateSearchResultFilter
             {
                 reasons.Add("ID was not found");
             }
-
-            if (contactIndex >= 0)
+            else
             {
-                var contact = GetSourceValue(result, contactIndex);
-                if (!NamesMatch(contact, result.Name))
+                if (!IsActiveStatus(result.CurrentStatus))
                 {
-                    reasons.Add("Contact does not match returned name");
+                    reasons.Add(result.CurrentStatus);
                 }
-            }
-
-            if (prisonNameIndex >= 0)
-            {
-                var prisonName = GetSourceValue(result, prisonNameIndex);
-                if (!InstitutionsMatch(prisonName, result.MostRecentInstitution))
+                else
                 {
-                    var matchedInstitution = FindInstitutionInfoRecord(
-                        institutionInfoRecords,
-                        result.MostRecentInstitution);
-                    var saintsNameMatches = matchedInstitution is not null &&
-                        SaintsNameMatchesPrisonName(matchedInstitution, prisonName);
-
-                    if (!saintsNameMatches)
+                    if (contactIndex >= 0)
                     {
-                        reasons.Add("Prison Name does not match Most Recent Institution");
-                        prisonMismatchOverride = matchedInstitution;
+                        var contact = GetSourceValue(result, contactIndex);
+                        if (!NamesMatch(contact, result.Name))
+                        {
+                            contact = result.Name;
+                            reasons.Add("Name Mismatch");
+                        }
+                    }
+
+                    if (prisonNameIndex >= 0)
+                    {
+                        var prisonName = GetSourceValue(result, prisonNameIndex);
+                        if (!InstitutionsMatch(prisonName, result.MostRecentInstitution) &&
+                            !InstitutionsMatch(prisonName.Replace("SP", "STATE PRISON"), result.MostRecentInstitution) &&
+                              !InstitutionsMatch(prisonName.Replace("WF", "WOMEN'S FACILITY"), result.MostRecentInstitution))
+                        {
+                            //if there is no saints name then the prison name should match most recent institution
+                            // search by saints name to see
+                            var matchedInstitution = FindInstitutionInfoRecordBySaintsName(
+                                institutionInfoRecords,
+                                prisonName);
+
+                            // checks if entry for saints name matches the most recent institution name
+                            var saintsNameMatches = matchedInstitution is not null &&
+                                (SaintsPrisonNameMatchesMostRecentPrisonName(matchedInstitution, result.MostRecentInstitution));
+
+                            if (!saintsNameMatches)
+                            {
+                                // pull info by institution name to display in spreadsheet
+                                var matchedInstitutionToRecord = FindInstitutionInfoRecord(
+                                institutionInfoRecords,
+                                result.MostRecentInstitution);
+
+                                if (matchedInstitutionToRecord is null)
+                                    matchedInstitutionToRecord = new InstitutionInfoRecord
+                                    { Address = string.Empty, InstitutionName = result.MostRecentInstitution, SaintsName = string.Empty };
+
+                                reasons.Add("Wrong Inst");
+                                prisonMismatchOverride = matchedInstitutionToRecord;
+                            }
+                        }
                     }
                 }
-            }
-
-            if (!IsActiveStatus(result.CurrentStatus))
-            {
-                reasons.Add("Current Status is not ACTIVE");
             }
 
             if (reasons.Count == 0)
@@ -141,6 +161,28 @@ public sealed partial class InmateSearchResultFilter
                 StringComparison.OrdinalIgnoreCase));
     }
 
+    private static InstitutionInfoRecord? FindInstitutionInfoRecordBySaintsName(
+        IReadOnlyList<InstitutionInfoRecord>? institutionInfoRecords,
+        string saintsName)
+    {
+        if (institutionInfoRecords is null)
+        {
+            return null;
+        }
+
+        var normalizedInstitution = NormalizeValue(saintsName);
+        if (string.IsNullOrWhiteSpace(normalizedInstitution))
+        {
+            return null;
+        }
+
+        return institutionInfoRecords.FirstOrDefault(record =>
+            string.Equals(
+                NormalizeValue(record.SaintsName),
+                normalizedInstitution,
+                StringComparison.OrdinalIgnoreCase));
+    }
+
     private static bool SaintsNameMatchesPrisonName(
         InstitutionInfoRecord institutionInfoRecord,
         string prisonName)
@@ -153,6 +195,22 @@ public sealed partial class InmateSearchResultFilter
 
         return string.Equals(
             NormalizeValue(institutionInfoRecord.SaintsName),
+            normalizedPrisonName,
+            StringComparison.OrdinalIgnoreCase);
+    }
+
+    private static bool SaintsPrisonNameMatchesMostRecentPrisonName(
+        InstitutionInfoRecord institutionInfoRecord,
+        string mostRecentPrisonName)
+    {
+        var normalizedPrisonName = NormalizeValue(mostRecentPrisonName);
+        if (string.IsNullOrWhiteSpace(normalizedPrisonName))
+        {
+            return false;
+        }
+
+        return string.Equals(
+            NormalizeValue(institutionInfoRecord.InstitutionName),
             normalizedPrisonName,
             StringComparison.OrdinalIgnoreCase);
     }
